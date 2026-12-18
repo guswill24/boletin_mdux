@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>MDUX · Tu código funciona. Ahora haz que quieran usarlo · UNAD</title>
+  <style>
+    body, table, td, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+    img {
+      -ms-interpolation-mode: bicubic;
+      border: 0;
+      outline: none;
+      text-decoration: none;
+      display: block;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ECEAF7;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    @media only screen and (max-width:620px) {
+      .email-wrapper { width: 100% !important; }
+      .hero-title { font-size: 25px !important; line-height: 32px !important; }
+      .terminal { font-size: 11px !important; line-height: 19px !important; }
+      .section-pad { padding: 30px 22px !important; }
+      .cta-btn { font-size: 15px !important; padding: 15px 22px !important; display: block !important; text-align: center !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .stack-cell { display: block !important; width: 100% !important; padding: 0 0 14px 0 !important; }
+    }
+  </style>
+</head>
+
+<body style="margin:0;padding:0;background-color:#ECEAF7;">
+  <!-- PREHEADER · text shown next to the subject line in the inbox -->
+  <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#ECEAF7;">
+    Ya sabes construir software. Aprende la otra mitad —diseñar para las personas— como opción de grado.
+    &#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;&#8203;&nbsp;
+  </div>
+
+  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#ECEAF7;">
+    <tr>
+      <td align="center" style="padding:28px 12px;">
+        <table class="email-wrapper" role="presentation" cellspacing="0" cellpadding="0" border="0" width="600"
+          style="background:#ffffff;border-radius:18px;overflow:hidden;box-shadow:0 10px 32px rgba(27,16,96,0.16);">
+
+          <!-- SIGNATURE BAR -->
+          <tr>
+            <td style="height:6px;line-height:6px;font-size:0;background-color:#7C3AED;background:linear-gradient(90deg,#22D3EE 0%,#7C3AED 38%,#E040FB 68%,#FFD21F 100%);">&nbsp;</td>
+          </tr>
+
+          <!-- TOP BAR -->
+          <tr>
+            <td style="background:#0A0E2E;padding:13px 32px;text-align:center;
+                       color:#9FB3E6;font-size:11px;letter-spacing:2px;
+                       text-transform:uppercase;font-weight:600;font-family:Arial,Helvetica,sans-serif;">
+              UNAD · ECBTI · Ingeniería de Sistemas
+            </td>
+          </tr>
+
+          <!-- HERO IMAGE -->
+          <tr>
+            <td style="background:#0A0E2E;padding:0;text-align:center;line-height:0;font-size:0;">
+              <img src="propuesta_3_email.jpg"
+                alt="Da vida a tus ideas con la Maestría en Diseño de Experiencias de Usuario (MDUX) · UNAD · 100% virtual"
+                width="600"
+                style="display:block;width:100%;max-width:600px;height:auto;margin:0 auto;" />
+            </td>
+          </tr>
+
+          <!-- ============================================================ -->
+          <!-- HOOK · the engineer's daily reality, told as a terminal       -->
+          <!-- ============================================================ -->
+          <tr>
+            <td style="background-color:#1B1060;background:linear-gradient(155deg,#0A0E2E 0%,#1B1060 55%,#3B1C8C 100%);
+                       padding:44px 40px 40px;text-align:center;">
+              <div style="display:inline-block;background:rgba(34,211,238,0.12);
+                          border:1px solid rgba(34,211,238,0.55);color:#67E8F9;
+                          font-size:10px;font-weight:700;letter-spacing:2px;
+                          text-transform:uppercase;padding:6px 16px;
+                          border-radius:20px;margin-bottom:24px;text-align:center;
+                          font-family:Arial,Helvetica,sans-serif;">
+                Para estudiantes de Ingeniería de Sistemas
+              </div>
+
+              <!-- Terminal card -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                style="background:#070A22;border:1px solid #2E2A6B;border-radius:12px;text-align:left;">
+                <tr>
+                  <td style="padding:10px 16px;border-bottom:1px solid #2E2A6B;font-size:0;line-height:0;">
+                    <span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#FF5F57;margin-right:6px;"></span>
+                    <span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#FEBC2E;margin-right:6px;"></span>
+                    <span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#28C840;"></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="terminal" style="padding:16px 18px 18px;font-family:Consolas,'Courier New',monospace;
+                                              font-size:13px;line-height:22px;color:#C7D2FE;">
+                    <span style="color:#7C83B8;">$</span> npm run build<br />
+                    <span style="color:#39D98A;">&#10004;</span> Compiló sin errores<br />
+                    <span style="color:#39D98A;">&#10004;</span> Todos los tests pasaron<br />
+                    <span style="color:#39D98A;">&#10004;</span> Desplegado en producción<br />
+                    <span style="color:#7C83B8;">$</span> usuarios --feedback<br />
+                    <span style="color:#FF6B8B;">&#10006; "No entiendo cómo se usa esto."</span>
+                  </td>
+                </tr>
+              </table>
+
+              <h1 class="hero-title" style="margin:30px 0 14px;color:#ffffff;font-size:29px;font-weight:800;line-height:36px;
+                         text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Tu código funciona.<br />
+                <span style="color:#FFD21F;">Ahora haz que quieran usarlo.</span>
+              </h1>
+              <div style="width:64px;height:3px;line-height:3px;font-size:0;margin:0 auto 22px;border-radius:3px;
+                          background-color:#22D3EE;background:linear-gradient(90deg,#22D3EE,#E040FB);">&nbsp;</div>
+              <p style="margin:0 auto 0;color:#D6DCFF;font-size:14px;line-height:24px;
+                        max-width:440px;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Ya sabes construir software. La <strong style="color:#ffffff;">Maestría en Diseño de Experiencias de Usuario (MDUX)</strong>
+                te enseña la otra mitad: entender a las personas que lo van a usar.
+                Y si estás por terminar tu carrera, <strong style="color:#ffffff;">puedes empezarla como opción de grado</strong>.
+              </p>
+            </td>
+          </tr>
+
+          <!-- ============================================================ -->
+          <!-- STACK UPGRADE · what you have + what MDUX adds                -->
+          <!-- ============================================================ -->
+          <tr>
+            <td class="section-pad" style="background:#ffffff;padding:42px 40px 10px;">
+              <p style="margin:0 0 6px;color:#6D28D9;font-size:10px;letter-spacing:3px;
+                        text-transform:uppercase;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Actualiza tu stack
+              </p>
+              <h2 style="margin:0 0 24px;color:#0A0E2E;font-size:20px;font-weight:800;text-align:center;
+                         line-height:27px;font-family:Arial,Helvetica,sans-serif;">
+                No cambias de carrera. <span style="color:#6D28D9;">Completas tu perfil.</span>
+              </h2>
+
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                <tr>
+                  <!-- TODAY -->
+                  <td class="stack-cell stack" width="48%" valign="top" style="padding-right:8px;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                      style="background:#F7F7FB;border:1px solid #E4E4EE;border-radius:12px;">
+                      <tr><td style="padding:18px 18px 14px;">
+                        <p style="margin:0 0 12px;color:#5B5675;font-size:11px;font-weight:700;letter-spacing:1.5px;
+                                  text-transform:uppercase;font-family:Consolas,'Courier New',monospace;">
+                          // Hoy sabes
+                        </p>
+                        <p style="margin:0 0 9px;color:#2A2548;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#9A96B3;margin-right:6px;">&#9656;</span>Programar y estructurar sistemas</p>
+                        <p style="margin:0 0 9px;color:#2A2548;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#9A96B3;margin-right:6px;">&#9656;</span>Modelar datos y bases de datos</p>
+                        <p style="margin:0 0 9px;color:#2A2548;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#9A96B3;margin-right:6px;">&#9656;</span>Levantar requisitos técnicos</p>
+                        <p style="margin:0;color:#2A2548;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#9A96B3;margin-right:6px;">&#9656;</span>Resolver problemas de código</p>
+                      </td></tr>
+                    </table>
+                  </td>
+
+                  <td class="stack-cell stack" width="4%" style="font-size:0;line-height:0;">&nbsp;</td>
+
+                  <!-- WITH MDUX -->
+                  <td class="stack-cell stack" width="48%" valign="top" style="padding-left:8px;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                      style="background-color:#F5F3FF;background:linear-gradient(155deg,#F5F3FF 0%,#ECFEFF 100%);
+                             border:1px solid #DDD6FE;border-top:4px solid #22D3EE;border-radius:12px;">
+                      <tr><td style="padding:18px 18px 14px;">
+                        <p style="margin:0 0 12px;color:#6D28D9;font-size:11px;font-weight:700;letter-spacing:1.5px;
+                                  text-transform:uppercase;font-family:Consolas,'Courier New',monospace;">
+                          + Con MDUX sumas
+                        </p>
+                        <p style="margin:0 0 9px;color:#0A0E2E;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#7C3AED;font-weight:800;margin-right:6px;">+</span>Investigar qué necesita el usuario</p>
+                        <p style="margin:0 0 9px;color:#0A0E2E;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#7C3AED;font-weight:800;margin-right:6px;">+</span>Diseñar la arquitectura de información</p>
+                        <p style="margin:0 0 9px;color:#0A0E2E;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#7C3AED;font-weight:800;margin-right:6px;">+</span>Prototipar y validar antes de programar</p>
+                        <p style="margin:0;color:#0A0E2E;font-size:13px;line-height:18px;font-family:Arial,Helvetica,sans-serif;"><span style="color:#7C3AED;font-weight:800;margin-right:6px;">+</span>Construir productos accesibles</p>
+                      </td></tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:22px auto 0;color:#2A2548;font-size:14px;line-height:22px;max-width:460px;
+                        text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                El ingeniero que entiende a las personas no solo implementa el producto:
+                <strong style="color:#0A0E2E;">decide cómo debe ser.</strong>
+              </p>
+            </td>
+          </tr>
+
+          <!-- ============================================================ -->
+          <!-- ROADMAP · the courses, framed as modules                      -->
+          <!-- ============================================================ -->
+          <tr>
+            <td class="section-pad" style="background:#ffffff;padding:34px 40px 8px;">
+              <p style="margin:0 0 6px;color:#6D28D9;font-size:10px;letter-spacing:3px;
+                        text-transform:uppercase;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Tu roadmap
+              </p>
+              <h2 style="margin:0 0 22px;color:#0A0E2E;font-size:20px;font-weight:800;text-align:center;
+                         line-height:27px;font-family:Arial,Helvetica,sans-serif;">
+                4 cursos · 11 créditos · 100% virtual
+              </h2>
+
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                style="border:1px solid #DDD6FE;border-radius:12px;">
+                <tr>
+                  <td width="56" valign="top" style="padding:16px 0 16px 18px;font-family:Consolas,'Courier New',monospace;font-size:15px;font-weight:700;color:#0891B2;">01</td>
+                  <td style="padding:16px 18px 16px 0;font-family:Arial,Helvetica,sans-serif;">
+                    <p style="margin:0 0 3px;color:#0A0E2E;font-size:14px;font-weight:700;">De requisitos a producto</p>
+                    <p style="margin:0;color:#5B5675;font-size:12px;line-height:17px;">Diseño de Productos de TI Centrados en el Usuario · 3 créditos</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="56" valign="top" style="padding:16px 0 16px 18px;border-top:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:15px;font-weight:700;color:#C026D3;">02</td>
+                  <td style="padding:16px 18px 16px 0;border-top:1px solid #EDE9FE;font-family:Arial,Helvetica,sans-serif;">
+                    <p style="margin:0 0 3px;color:#0A0E2E;font-size:14px;font-weight:700;">Del modelo de datos al flujo de pantallas</p>
+                    <p style="margin:0;color:#5B5675;font-size:12px;line-height:17px;">Arquitectura de la Información y Prototipado · 3 créditos</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="56" valign="top" style="padding:16px 0 16px 18px;border-top:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:15px;font-weight:700;color:#16A34A;">03</td>
+                  <td style="padding:16px 18px 16px 0;border-top:1px solid #EDE9FE;font-family:Arial,Helvetica,sans-serif;">
+                    <p style="margin:0 0 3px;color:#0A0E2E;font-size:14px;font-weight:700;">Software que funciona para todas las personas</p>
+                    <p style="margin:0;color:#5B5675;font-size:12px;line-height:17px;">Diseño de la Accesibilidad · 3 créditos</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="56" valign="top" style="padding:16px 0 16px 18px;border-top:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:15px;font-weight:700;color:#CA8A04;">04</td>
+                  <td style="padding:16px 18px 16px 0;border-top:1px solid #EDE9FE;font-family:Arial,Helvetica,sans-serif;">
+                    <p style="margin:0 0 3px;color:#0A0E2E;font-size:14px;font-weight:700;">Cómo se comporta una interfaz cuando alguien la toca</p>
+                    <p style="margin:0;color:#5B5675;font-size:12px;line-height:17px;">Interaction Paradigms · 2 créditos</p>
+                  </td>
+                </tr>
+              </table>
+
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top:20px;">
+                <tr>
+                  <td align="center">
+                    <a href="https://boletin-mdux.vercel.app/brochure_maestria_diseno_experiencias_ux.pdf" target="_blank"
+                      style="display:inline-block;color:#6D28D9;font-weight:700;font-size:13px;
+                             text-decoration:underline;font-family:Arial,Helvetica,sans-serif;">
+                      &#128196; Ver el brochure completo del programa
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================ -->
+          <!-- HOW IT WORKS · practical conditions + steps + primary CTA     -->
+          <!-- ============================================================ -->
+          <tr>
+            <td class="section-pad" style="background:#ffffff;padding:34px 40px 30px;">
+              <p style="margin:0 0 16px;color:#6D28D9;font-size:10px;letter-spacing:3px;
+                        text-transform:uppercase;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Cómo funciona
+              </p>
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                style="background-color:#F5F3FF;background:linear-gradient(155deg,#F5F3FF 0%,#ECFEFF 100%);
+                       border:1px solid #DDD6FE;border-radius:14px;">
+                <tr>
+                  <td style="padding:20px 24px;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                      <tr>
+                        <td style="padding:7px 0;font-size:13px;color:#2A2548;font-family:Arial,Helvetica,sans-serif;">
+                          <span style="color:#7C3AED;font-weight:800;margin-right:8px;">&#10003;</span>
+                          Los cursos cuentan como tu <strong style="color:#0A0E2E;">opción de grado</strong> de Ingeniería de Sistemas
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:7px 0;font-size:13px;color:#2A2548;border-top:1px solid #DDD6FE;font-family:Arial,Helvetica,sans-serif;">
+                          <span style="color:#7C3AED;font-weight:800;margin-right:8px;">&#10003;</span>
+                          Avanzas en tu posgrado <strong style="color:#0A0E2E;">mientras terminas el pregrado</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:7px 0;font-size:13px;color:#2A2548;border-top:1px solid #DDD6FE;font-family:Arial,Helvetica,sans-serif;">
+                          <span style="color:#7C3AED;font-weight:800;margin-right:8px;">&#10003;</span>
+                          <strong style="color:#0A0E2E;">Hasta 30% de descuento</strong> en matrícula por ser de la UNAD
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:7px 0;font-size:13px;color:#2A2548;border-top:1px solid #DDD6FE;font-family:Arial,Helvetica,sans-serif;">
+                          <span style="color:#7C3AED;font-weight:800;margin-right:8px;">&#10003;</span>
+                          Avalados por resolución institucional
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top:22px;">
+                <tr>
+                  <td valign="top" style="width:34px;font-size:13px;color:#7C3AED;font-weight:800;font-family:Consolas,'Courier New',monospace;">[1]</td>
+                  <td style="padding-bottom:12px;font-family:Arial,Helvetica,sans-serif;">
+                    <span style="color:#0A0E2E;font-size:13px;">Verifica tu avance <strong>(90% o más)</strong> en el Campus Virtual.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td valign="top" style="width:34px;font-size:13px;color:#7C3AED;font-weight:800;font-family:Consolas,'Courier New',monospace;">[2]</td>
+                  <td style="padding-bottom:12px;font-family:Arial,Helvetica,sans-serif;">
+                    <span style="color:#0A0E2E;font-size:13px;">Registra la opción de posgrado en el <strong>Módulo de Opciones de Trabajo de Grado</strong>.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td valign="top" style="width:34px;font-size:13px;color:#7C3AED;font-weight:800;font-family:Consolas,'Courier New',monospace;">[3]</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;">
+                    <span style="color:#0A0E2E;font-size:13px;">Contacta a tu <strong>Líder Zonal ECBTI</strong> para confirmar requisitos.</span>
+                  </td>
+                </tr>
+              </table>
+
+              <div style="text-align:center;margin-top:26px;">
+                <a href="https://wa.me/573217094838?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Maestr%C3%ADa%20en%20Dise%C3%B1o%20de%20Experiencia%20de%20Usuario%20(MDUX)%20como%20opci%C3%B3n%20de%20grado." target="_blank"
+                  style="display:inline-block;background-color:#FFD21F;background:linear-gradient(135deg,#FFE14D,#FFB800);
+                         color:#0A0E2E;font-weight:800;font-size:16px;padding:16px 42px;
+                         border-radius:9px;letter-spacing:0.2px;font-family:Arial,Helvetica,sans-serif;
+                         box-shadow:0 8px 20px rgba(255,184,0,0.35);">
+                  Escríbele al Líder del Programa&nbsp;&#8594;
+                </a>
+              </div>
+              <p style="margin:12px 0 0;color:#5B5675;font-size:11px;line-height:16px;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Atención directa por WhatsApp · sin compromiso · cupos limitados, fecha límite: 20 de enero de 2027
+              </p>
+            </td>
+          </tr>
+
+          <!-- ============================================================ -->
+          <!-- CLOSING · next step, in the engineer's language               -->
+          <!-- ============================================================ -->
+          <tr>
+            <td style="background-color:#1B1060;background:linear-gradient(155deg,#3B1C8C 0%,#1B1060 50%,#0A0E2E 100%);
+                       padding:44px 40px 40px;text-align:center;">
+              <div style="display:inline-block;background:#070A22;border:1px solid #2E2A6B;border-radius:8px;
+                          padding:10px 16px;margin-bottom:22px;font-family:Consolas,'Courier New',monospace;
+                          font-size:13px;color:#C7D2FE;text-align:left;">
+                <span style="color:#7C83B8;">$</span> git commit -m <span style="color:#FFD21F;">"siguiente paso: MDUX"</span>
+              </div>
+              <h2 style="margin:0 0 14px;color:#ffffff;font-size:23px;font-weight:800;line-height:31px;
+                         text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Tu opción de grado puede ser<br />
+                <span style="color:#FFD21F;">el primer paso de tu maestría.</span>
+              </h2>
+              <p style="margin:0 auto 26px;color:#D6DCFF;font-size:13px;line-height:22px;
+                        max-width:400px;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Escríbele al Líder del Programa, cuéntale en qué semestre vas y revisen juntos si ya puedes inscribirte.
+              </p>
+              <a class="cta-btn" href="https://wa.me/573217094838?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Maestr%C3%ADa%20en%20Dise%C3%B1o%20de%20Experiencia%20de%20Usuario%20(MDUX)%20como%20opci%C3%B3n%20de%20grado." target="_blank"
+                style="display:inline-block;background-color:#7C3AED;background:linear-gradient(135deg,#22D3EE 0%,#7C3AED 100%);
+                       color:#ffffff;font-weight:800;font-size:16px;
+                       padding:16px 42px;border-radius:9px;font-family:Arial,Helvetica,sans-serif;
+                       box-shadow:0 8px 24px rgba(34,211,238,0.35);
+                       margin-bottom:16px;text-align:center;">
+                Hablar con el Líder por WhatsApp&nbsp;&#8594;
+              </a>
+              <p style="margin:0 0 14px;color:#D6DCFF;font-size:12px;line-height:18px;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                WhatsApp directo: <strong style="color:#ffffff;">321 709 4838</strong> · sin compromiso.
+              </p>
+              <a href="mailto:maestria.disenoux@unad.edu.co"
+                style="display:inline-block;border:1px solid rgba(103,232,249,0.6);
+                       color:#ffffff;font-weight:600;font-size:12px;
+                       padding:10px 22px;border-radius:8px;margin:6px 6px 0;text-align:center;
+                       font-family:Arial,Helvetica,sans-serif;">
+                &#9993; Escribir por correo electrónico
+              </a>
+              <a href="https://boletin-mdux.vercel.app/brochure_maestria_diseno_experiencias_ux.pdf" target="_blank"
+                style="display:inline-block;border:1px solid rgba(103,232,249,0.6);
+                       color:#ffffff;font-weight:600;font-size:12px;
+                       padding:10px 22px;border-radius:8px;margin:6px 6px 0;text-align:center;
+                       font-family:Arial,Helvetica,sans-serif;">
+                &#128196; Descargar brochure PDF
+              </a>
+            </td>
+          </tr>
+
+          <!-- FOOTER -->
+          <tr>
+            <td style="background:#ffffff;padding:28px 40px 24px;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                <tr>
+                  <td valign="top">
+                    <p style="margin:0 0 3px;color:#0A0E2E;font-size:13px;font-weight:700;font-family:Arial,Helvetica,sans-serif;">
+                      Camilo Andrés Andrade Ojeda
+                    </p>
+                    <p style="margin:0 0 8px;color:#5B5675;font-size:11px;line-height:16px;font-family:Arial,Helvetica,sans-serif;">
+                      Líder Programa MDUX · ECBTI · UNAD
+                    </p>
+                    <a href="mailto:maestria.disenoux@unad.edu.co"
+                      style="color:#6D28D9;font-size:12px;font-weight:600;text-align:left;font-family:Arial,Helvetica,sans-serif;">
+                      &#128231; maestria.disenoux@unad.edu.co
+                    </a><br />
+                    <a href="https://wa.me/573217094838?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Maestr%C3%ADa%20en%20Dise%C3%B1o%20de%20Experiencia%20de%20Usuario%20(MDUX)%20como%20opci%C3%B3n%20de%20grado." target="_blank"
+                      style="display:inline-block;margin-top:4px;color:#6D28D9;font-size:12px;font-weight:600;text-align:left;font-family:Arial,Helvetica,sans-serif;">
+                      &#128172; WhatsApp 321 709 4838
+                    </a>
+                  </td>
+                  <td valign="top" align="right">
+                    <a href="https://estudios.unad.edu.co/maestria-en-diseno-de-experiencia-de-usuario"
+                      style="display:inline-block;background:#F5F3FF;border:1px solid #DDD6FE;
+                             color:#6D28D9;font-size:11px;font-weight:700;
+                             padding:8px 14px;border-radius:6px;letter-spacing:0.5px;text-align:center;
+                             font-family:Arial,Helvetica,sans-serif;">
+                      &#127760; Sitio MDUX
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <div style="width:100%;height:1px;background:#F1EEFA;margin:18px 0 14px;"></div>
+              <p style="margin:0;color:#9aa2ba;font-size:10px;line-height:16px;text-align:center;font-family:Arial,Helvetica,sans-serif;">
+                Recibes este mensaje porque eres estudiante de Ingeniería de Sistemas de la UNAD.<br />
+                Universidad Nacional Abierta y a Distancia · ECBTI · MDUX<br />
+                Si no deseas recibir más comunicaciones, responde con el asunto
+                <em>"Cancelar suscripción"</em>.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="height:5px;line-height:5px;font-size:0;background-color:#7C3AED;background:linear-gradient(90deg,#22D3EE 0%,#7C3AED 38%,#E040FB 68%,#FFD21F 100%);">&nbsp;</td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
