@@ -226,6 +226,53 @@
       .copy { width: 100%; }
     }
 
+    .cat-nav { margin-top: 22px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+    .cat-nav a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0E7490;
+      background: #fff;
+      border: 1px solid #67E8F9;
+      border-radius: 999px;
+      padding: 8px 18px;
+    }
+
+    .cat-nav a:hover { background: #ECFEFF; }
+
+    .category {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px 24px 22px;
+      scroll-margin-top: 16px;
+    }
+
+    .cat-label {
+      display: block;
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .category h2 { color: var(--navy); font-size: 1.6rem; line-height: 1.25; margin-bottom: 6px; }
+
+    .category h2 span { color: #0891B2; }
+
+    .category p { color: var(--muted); font-size: 0.95rem; }
+
+    .cat-divider {
+      max-width: 1052px;
+      margin: 8px auto 32px;
+      height: 3px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--cyan), #38BDF8, var(--violet));
+      opacity: 0.5;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -241,14 +288,23 @@
   <div class="bar"></div>
 
   <header>
-    <span class="eyebrow">MDUX · Opción de grado</span>
-    <h1>Propuestas de correo para <span>egresandos</span></h1>
+    <span class="eyebrow">MDUX · Envíos masivos</span>
+    <h1>Propuestas de correo <span>MDUX</span></h1>
     <p>
-      Tres enfoques para invitar a estudiantes próximos a graduarse a matricular créditos de la
-      Maestría en Diseño de Experiencias de Usuario (MDUX) como opción de grado.
-      Cada propuesta habla a un público distinto.
+      Propuestas para invitar a la comunidad UNAD a la Maestría en Diseño de Experiencias de Usuario (MDUX),
+      organizadas por público. Cada categoría incluye asuntos sugeridos para el envío.
     </p>
+    <nav class="cat-nav" aria-label="Categorías">
+      <a href="#egresandos">Egresandos · A, B, C</a>
+      <a href="#egresados">Egresados · D, E, F</a>
+    </nav>
   </header>
+
+  <div class="category" id="egresandos">
+    <span class="cat-label">Categoría 1</span>
+    <h2>Egresandos <span>· opción de grado</span></h2>
+    <p>Estudiantes próximos a graduarse que pueden matricular créditos de la maestría como opción de grado.</p>
+  </div>
 
   <main>
     <!-- Proposal A -->
@@ -317,8 +373,8 @@
 
   <section class="subjects" aria-labelledby="subjects-title">
     <div class="subjects-box">
-      <h2 id="subjects-title">Asuntos sugeridos para el envío masivo</h2>
-      <p>Funcionan con cualquiera de las tres propuestas. Usa el botón para copiar el asunto.</p>
+      <h2 id="subjects-title">Asuntos sugeridos · Egresandos</h2>
+      <p>Funcionan con cualquiera de las propuestas A, B y C. Usa el botón para copiar el asunto.</p>
       <ol>
         <li class="subject">
           <span class="num">1</span>
@@ -341,6 +397,112 @@
           <div class="text">
             <strong>Diseña experiencias que la gente quiera usar · MDUX UNAD</strong>
             <span>Aspiracional: despierta curiosidad por el diseño UX.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="cat-divider" aria-hidden="true"></div>
+
+  <div class="category" id="egresados">
+    <span class="cat-label">Categoría 2</span>
+    <h2>Egresados <span>· siguiente título</span></h2>
+    <p>Profesionales graduados de la UNAD con descuento exclusivo para cursar la maestría.</p>
+  </div>
+
+  <main>
+    <!-- Proposal D -->
+    <article class="card">
+      <a class="thumb" href="egresados_d.html" target="_blank" rel="noopener" aria-label="Abrir propuesta D">
+        <img src="propuesta_2_email.jpg" alt="Cabecera de la propuesta D: Maestría en Diseño de Experiencia de Usuario" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-a">Propuesta D · Egresados</span>
+        <h2>Tu siguiente título ya tiene nombre propio</h2>
+        <p class="hook">“La UNAD sigue contigo, ahora con maestría.”</p>
+        <p class="desc">
+          Enfoque aspiracional y el más cercano al mensaje institucional. Presenta el beneficio de egresado
+          y tres razones para dar el paso: 3 periodos, proyección en TI y el modelo UNAD que ya conoce.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> egresados/as de cualquier programa UNAD</li>
+          <li><strong>Tono:</strong> aspiracional, institucional</li>
+        </ul>
+        <a class="btn" href="egresados_d.html" target="_blank" rel="noopener">Ver propuesta D →</a>
+      </div>
+    </article>
+
+    <!-- Proposal E -->
+    <article class="card">
+      <a class="thumb" href="egresados_e.html" target="_blank" rel="noopener" aria-label="Abrir propuesta E">
+        <img src="propuesta_1_email.jpg" alt="Cabecera de la propuesta E: Maestría en Diseño de Experiencia de Usuario" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-b">Propuesta E · Egresados</span>
+        <h2>Ser egresado/a UNAD tiene beneficios</h2>
+        <p class="hook">“Tres razones para no dejarlo pasar.”</p>
+        <p class="desc">
+          Enfoque práctico y de valor: descuento, 10% adicional con certificado electoral y 3 periodos.
+          Explica en 3 pasos cómo aprovechar el beneficio antes de la fecha límite.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> egresados/as que deciden por beneficios concretos</li>
+          <li><strong>Tono:</strong> claro, orientado a la acción</li>
+        </ul>
+        <a class="btn" href="egresados_e.html" target="_blank" rel="noopener">Ver propuesta E →</a>
+      </div>
+    </article>
+
+    <!-- Proposal F -->
+    <article class="card">
+      <a class="thumb" href="egresados_f.html" target="_blank" rel="noopener" aria-label="Abrir propuesta F">
+        <img src="propuesta_3_email.jpg" alt="Cabecera de la propuesta F: Maestría en Diseño de Experiencia de Usuario" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-c">Propuesta F · Egresados</span>
+        <h2>Tu historia en la UNAD no termina aquí</h2>
+        <p class="hook">“Te graduaste. De egresado/a a magíster.”</p>
+        <p class="desc">
+          Enfoque emocional de continuidad. Una línea de tiempo muestra el camino: pregrado logrado,
+          maestría en 3 periodos y el título de magíster.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> egresados/as con vínculo afectivo con la UNAD</li>
+          <li><strong>Tono:</strong> cercano, emotivo</li>
+        </ul>
+        <a class="btn" href="egresados_f.html" target="_blank" rel="noopener">Ver propuesta F →</a>
+      </div>
+    </article>
+  </main>
+
+  <section class="subjects" aria-labelledby="subjects-title-egresados">
+    <div class="subjects-box">
+      <h2 id="subjects-title-egresados">Asuntos sugeridos · Egresados</h2>
+      <p>Funcionan con cualquiera de las propuestas D, E y F. Usa el botón para copiar el asunto.</p>
+      <ol>
+        <li class="subject">
+          <span class="num">1</span>
+          <div class="text">
+            <strong>Hay una forma de seguir creciendo después de tu título</strong>
+            <span>Despierta curiosidad: invita a abrir el correo para descubrir cuál es.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+        <li class="subject">
+          <span class="num">2</span>
+          <div class="text">
+            <strong>Egresado/a UNAD: tienes descuento para tu Maestría en Diseño UX</strong>
+            <span>Directo al beneficio exclusivo de egresado.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+        <li class="subject">
+          <span class="num">3</span>
+          <div class="text">
+            <strong>Te graduaste. Tu siguiente título te espera · UNAD</strong>
+            <span>Emotivo: conecta el logro del pregrado con el siguiente paso.</span>
           </div>
           <button class="copy" type="button">Copiar</button>
         </li>
