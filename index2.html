@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Propuestas de correo para estudiantes próximos a egresar: créditos de la Maestría en Diseño de Experiencias de Usuario (MDUX) como opción de grado.">
+  <meta name="theme-color" content="#0A0E2E">
+  <title>MDUX · Propuestas para egresandos · UNAD</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0A0E2E;
+      --ink: #1E293B;
+      --muted: #475569;
+      --bg: #E6F4FB;
+      --card: #ffffff;
+      --line: #BAE6FD;
+      --accent: #0369A1;
+      --cyan: #22D3EE;
+      --violet: #7C3AED;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(160deg, #ECFEFF 0%, var(--bg) 45%, #DBEAFE 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .bar { height: 6px; background: linear-gradient(90deg, var(--cyan), #38BDF8, var(--violet)); }
+
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 56px 24px 32px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #fff;
+      border: 1px solid #67E8F9;
+      color: #0E7490;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    h1 span { color: #0891B2; }
+
+    header p {
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 8px 24px 56px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 30px rgba(8, 47, 73, 0.10);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(8, 47, 73, 0.16);
+    }
+
+    .thumb {
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: var(--navy);
+      overflow: hidden;
+    }
+
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+
+    .tag {
+      align-self: flex-start;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .tag-a { background: #ECFEFF; color: #0E7490; }
+    .tag-b { background: #E0F2FE; color: #0369A1; }
+    .tag-c { background: #EEF2FF; color: #4338CA; }
+
+    .card h2 { color: var(--navy); font-size: 1.2rem; line-height: 1.3; margin-bottom: 4px; }
+
+    .hook { color: #0891B2; font-weight: 700; font-size: 0.9rem; margin-bottom: 12px; }
+
+    .desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+
+    .meta { list-style: none; margin-bottom: 20px; }
+
+    .meta li {
+      font-size: 0.85rem;
+      color: var(--ink);
+      padding: 6px 0;
+      border-top: 1px solid #E0F2FE;
+    }
+
+    .meta strong { color: var(--navy); }
+
+    .btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      padding: 13px 20px;
+      border-radius: 10px;
+      background: #0EA5E9;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      box-shadow: 0 8px 20px rgba(34, 211, 238, 0.30);
+    }
+
+    .btn:hover, .btn:focus-visible { filter: brightness(1.08); }
+
+    .btn:focus-visible, .thumb:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 0 24px 40px;
+    }
+
+    footer a { color: var(--accent); font-weight: 700; }
+  </style>
+</head>
+
+<body>
+  <div class="bar"></div>
+
+  <header>
+    <span class="eyebrow">MDUX · Opción de grado</span>
+    <h1>Propuestas de correo para <span>egresandos</span></h1>
+    <p>
+      Tres enfoques para invitar a estudiantes próximos a graduarse a matricular créditos de la
+      Maestría en Diseño de Experiencias de Usuario (MDUX) como opción de grado.
+      Cada propuesta habla a un público distinto.
+    </p>
+  </header>
+
+  <main>
+    <!-- Proposal A -->
+    <article class="card">
+      <a class="thumb" href="egresandos_a.html" target="_blank" rel="noopener" aria-label="Abrir propuesta A">
+        <img src="propuesta_1_email.jpg" alt="Cabecera de la propuesta A: Maestría en Diseño de Experiencias de Usuario" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-a">Propuesta A · Todos los programas</span>
+        <h2>Diseña lo que aún no existe</h2>
+        <p class="hook">“Cada pantalla que odias fue diseñada por alguien.”</p>
+        <p class="desc">
+          Enfoque emocional y aspiracional. Muestra la diferencia entre una interfaz que solo funciona
+          y una diseñada para sentirse simple, y presenta los cursos como el siguiente capítulo del estudiante.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> estudiantes de cualquier pregrado UNAD con 90% de avance</li>
+          <li><strong>Tono:</strong> manifiesto, inspirador</li>
+        </ul>
+        <a class="btn" href="egresandos_a.html" target="_blank" rel="noopener">Ver propuesta A →</a>
+      </div>
+    </article>
+
+    <!-- Proposal B -->
+    <article class="card">
+      <a class="thumb" href="egresandos_b.html" target="_blank" rel="noopener" aria-label="Abrir propuesta B">
+        <img src="propuesta_3_email.jpg" alt="Cabecera de la propuesta B: Da vida a tus ideas" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-b">Propuesta B · Ingeniería de Sistemas</span>
+        <h2>Tu código funciona. Ahora haz que quieran usarlo</h2>
+        <p class="hook">“$ usuarios --feedback → No entiendo cómo se usa esto.”</p>
+        <p class="desc">
+          Habla el lenguaje del desarrollador: terminal, stack y roadmap. Contrasta lo que el ingeniero
+          ya sabe con lo que suma la MDUX para completar su perfil.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> estudiantes de Ingeniería de Sistemas</li>
+          <li><strong>Tono:</strong> técnico, cercano, directo</li>
+        </ul>
+        <a class="btn" href="egresandos_b.html" target="_blank" rel="noopener">Ver propuesta B →</a>
+      </div>
+    </article>
+
+    <!-- Proposal C -->
+    <article class="card">
+      <a class="thumb" href="egresandos_c.html" target="_blank" rel="noopener" aria-label="Abrir propuesta C">
+        <img src="propuesta_2_email.jpg" alt="Cabecera de la propuesta C: Lidera el Diseño de Experiencias Digitales" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="tag tag-c">Propuesta C · Sistemas, Multimedia e Industrial</span>
+        <h2>Todo ingeniero diseña sistemas</h2>
+        <p class="hook">“Pocos los diseñan para personas.”</p>
+        <p class="desc">
+          Une a tres ingenierías alrededor de un punto común: la persona que usa lo que construyen.
+          Destaca la matrícula de 11 créditos de maestría como opción de grado.
+        </p>
+        <ul class="meta">
+          <li><strong>Público:</strong> Ingeniería de Sistemas, Multimedia e Industrial</li>
+          <li><strong>Tono:</strong> integrador, orientado a la acción</li>
+        </ul>
+        <a class="btn" href="egresandos_c.html" target="_blank" rel="noopener">Ver propuesta C →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Maestría en Diseño de Experiencias de Usuario · ECBTI · UNAD ·
+    <a href="brochure_maestria_diseno_experiencias_ux.pdf" target="_blank" rel="noopener">Brochure del programa</a>
+  </footer>
+</body>
+
+</html>
