@@ -7,6 +7,20 @@
   <meta name="description" content="Propuestas de correo para estudiantes próximos a egresar: créditos de la Maestría en Diseño de Experiencias de Usuario (MDUX) como opción de grado.">
   <meta name="theme-color" content="#0A0E2E">
   <title>MDUX · Propuestas para egresandos · UNAD</title>
+  <script>
+    if (sessionStorage.getItem('mdux-auth') === 'ok') document.documentElement.classList.add('unlocked');
+  </script>
+  <style>
+    html:not(.unlocked) body > :not(#gate) { display: none !important; }
+    html.unlocked #gate { display: none; }
+    #gate { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    #gate form { background: #fff; border: 1px solid #BAE6FD; border-radius: 16px; padding: 32px; width: 100%; max-width: 360px; box-shadow: 0 10px 30px rgba(10,14,46,.12); text-align: center; }
+    #gate h1 { font-size: 20px; color: #0A0E2E; margin-bottom: 8px; }
+    #gate p { font-size: 14px; color: #475569; margin-bottom: 20px; }
+    #gate input { width: 100%; padding: 12px; border: 1px solid #BAE6FD; border-radius: 8px; font-size: 16px; margin-bottom: 12px; }
+    #gate button { width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #0369A1; color: #fff; font-size: 16px; font-weight: bold; cursor: pointer; }
+    #gate .error { color: #B91C1C; font-size: 13px; margin: 12px 0 0; min-height: 1em; }
+  </style>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -285,6 +299,15 @@
 </head>
 
 <body>
+  <div id="gate">
+    <form id="gate-form" autocomplete="off">
+      <h1>Acceso restringido</h1>
+      <p>Ingresa la contraseña para ver las propuestas.</p>
+      <input id="gate-password" type="password" placeholder="Contraseña" required autofocus aria-label="Contraseña">
+      <button type="submit">Entrar</button>
+      <p id="gate-error" class="error" role="alert"></p>
+    </form>
+  </div>
   <div class="bar"></div>
 
   <header>
@@ -623,6 +646,34 @@
   </footer>
 
   <script>
+    (function () {
+      // SHA-256 of the access password. To change it, replace this hash.
+      var PASSWORD_HASH = '9db483d9d50378d85957396a3732fdafc20f4fce271ad538ee72de324659206c';
+      var form = document.getElementById('gate-form');
+      var input = document.getElementById('gate-password');
+      var error = document.getElementById('gate-error');
+
+      function sha256(text) {
+        return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function (buf) {
+          return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+        });
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        sha256(input.value).then(function (hash) {
+          if (hash === PASSWORD_HASH) {
+            sessionStorage.setItem('mdux-auth', 'ok');
+            document.documentElement.classList.add('unlocked');
+          } else {
+            error.textContent = 'Contraseña incorrecta.';
+            input.value = '';
+            input.focus();
+          }
+        });
+      });
+    })();
+
     document.querySelectorAll('.copy').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.parentElement.querySelector('strong').textContent.trim();
