@@ -155,6 +155,77 @@
 
     .btn:focus-visible, .thumb:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
 
+    .subjects {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+    }
+
+    .subjects-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(8, 47, 73, 0.10);
+    }
+
+    .subjects h2 { color: var(--navy); font-size: 1.3rem; margin-bottom: 6px; }
+
+    .subjects-box > p { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+
+    .subjects ol { list-style: none; display: grid; gap: 12px; }
+
+    .subject {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #F0F9FF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .subject .num {
+      flex: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+    }
+
+    .subject .text { flex: 1; }
+
+    .subject .text strong { display: block; color: var(--navy); font-size: 1rem; }
+
+    .subject .text span { color: var(--muted); font-size: 0.82rem; }
+
+    .copy {
+      flex: none;
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #0E7490;
+      background: #fff;
+      border: 1px solid #67E8F9;
+      border-radius: 8px;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+
+    .copy:hover { background: #ECFEFF; }
+
+    .copy:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+    @media (max-width: 600px) {
+      .subject { flex-wrap: wrap; }
+      .copy { width: 100%; }
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -244,10 +315,55 @@
     </article>
   </main>
 
+  <section class="subjects" aria-labelledby="subjects-title">
+    <div class="subjects-box">
+      <h2 id="subjects-title">Asuntos sugeridos para el envío masivo</h2>
+      <p>Funcionan con cualquiera de las tres propuestas. Usa el botón para copiar el asunto.</p>
+      <ol>
+        <li class="subject">
+          <span class="num">1</span>
+          <div class="text">
+            <strong>Gradúate de pregrado avanzando en tu Maestría · UNAD</strong>
+            <span>Directo al beneficio: dos logros en un solo paso.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+        <li class="subject">
+          <span class="num">2</span>
+          <div class="text">
+            <strong>Tu opción de grado puede ser el primer paso de tu maestría · UNAD</strong>
+            <span>Replantea la opción de grado como inicio de algo más grande.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+        <li class="subject">
+          <span class="num">3</span>
+          <div class="text">
+            <strong>Diseña experiencias que la gente quiera usar · MDUX UNAD</strong>
+            <span>Aspiracional: despierta curiosidad por el diseño UX.</span>
+          </div>
+          <button class="copy" type="button">Copiar</button>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <footer>
     Maestría en Diseño de Experiencias de Usuario · ECBTI · UNAD ·
     <a href="brochure_maestria_diseno_experiencias_ux.pdf" target="_blank" rel="noopener">Brochure del programa</a>
   </footer>
+
+  <script>
+    document.querySelectorAll('.copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.parentElement.querySelector('strong').textContent.trim();
+        navigator.clipboard.writeText(text).then(function () {
+          btn.textContent = '¡Copiado!';
+          setTimeout(function () { btn.textContent = 'Copiar'; }, 1800);
+        });
+      });
+    });
+  </script>
 </body>
 
 </html>
